@@ -11,12 +11,12 @@ Ma route est une application qui permet d'afficher les horaires d'autobus quand 
  - Consulter l'horaire d'une autobus (recherche par numéro d'autobus)  
  - Consulter la liste des arrêts d'autobus. (recherche par # arrêt)
  - Visualiser les horaires pour tout les autobus à votre arrêt.
- - Voir l'horaire pour les trois prochain autobus.
+ - Voir les trois prochaines horaires pour votre autobus.
  - Afficher le trajet de votre autobus ainsi que l'heure qu'il arrive a chaque arrêts.
  - Sauve et charger vos horaires d'autobus favoris.
  - Choisir votre autobus a partir de vos favoris pour visualiser l'horaire courant.
 
-Base de donnée sera implementer en forme statique au depart pour effectuer les testes.
+_La base de données sera un fichier statique pour effectuer les tests ._
 
 ***
 
